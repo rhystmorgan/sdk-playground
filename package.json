@@ -4,13 +4,22 @@
   "description": "",
   "license": "ISC",
   "author": "",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
     "@vechain/sdk-core": "^2.0.7",
-    "@vechain/sdk-network": "^2.0.7"
+    "@vechain/sdk-errors": "^2.0.7",
+    "@vechain/sdk-ethers-adapter": "^2.0.7",
+    "@vechain/sdk-hardhat-plugin": "^2.0.7",
+    "@vechain/sdk-logging": "^2.0.7",
+    "@vechain/sdk-network": "^2.0.7",
+    "@vechain/sdk-rpc-proxy": "^1.1.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "typescript": "^5.9.3"
   }
 }
